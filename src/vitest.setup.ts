@@ -1,0 +1,1 @@
+// This file exists to be used by vitest, but the types are declared in src/types/vitest.d.ts
